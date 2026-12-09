@@ -1,1 +1,19 @@
-# Tyler B. Hughes
+# Tyler B. Hughes, Ph.D.
+
+Principal Data Scientist at OpenX | Computational Systems Ph.D. (Washington University in St. Louis). I build autonomous AI systems, multi-model verification harnesses, and formally checked mathematical research tools.
+
+## Selected Projects
+
+- **[MathDiscoveries.org](https://mathdiscoveries.org)** ([`@mathdiscoveries`](https://github.com/mathdiscoveries) · [YouTube](https://www.youtube.com/@MathDiscoveries))
+  Autonomous multi-model mathematical discovery and formalization pipeline: **111 published Lean 4-checked results** (unrefereed), **105 original public Lean 4 repositories**, **42 entries on [Palomar Registry](https://palomar-registry.org/)**, **35 Wolfram MathWorld citations** across 33 results (including [3D Cube-Cutting](https://mathworld.wolfram.com/Cube-CuttingProblem.html), [Tuza's Conjecture](https://mathworld.wolfram.com/TuzasConjecture.html), [Strong Dirac Conjecture](https://mathworld.wolfram.com/StrongDiracConjecture.html), [Polyomino Tiling](https://mathworld.wolfram.com/PolyominoTiling.html), [Balanced Repetition Threshold](https://mathworld.wolfram.com/BalancedRepetitionThreshold.html), and [Spectral Gap](https://mathworld.wolfram.com/SpectralGap.html)), and [OEIS A400043](https://oeis.org/A400043).
+- **[AIMathExplorer.com](https://aimathexplorer.com)**
+  Interactive Proof Graph and registry observatory spanning **2,337 Palomar Lean 4 entries** and **2,802 Hexagon preprints**, plus an 8-page walkthrough (10,024 declarations, 12,012 steps) of [`leanprover-community/riemann-hypothesis`](https://aimathexplorer.com/walkthroughs/riemann-hypothesis).
+- **[OuroborosConjecture.org](https://ouroborosconjecture.org)**
+  Interactive 10-base spiral visualizer and live Web Audio percussion instrument exploring the Ouroboros Conjecture across bases 2 through 11.
+- **[mixture-of-models.com](https://mixture-of-models.com)** ([`@mixtureofmodels`](https://x.com/mixtureofmodels))
+  Closed-loop multi-model AI system generating writing and illustrations guided by live audience feedback.
+
+## Research & Patent
+
+- **[Google Scholar](https://scholar.google.com/citations?user=CTU5IeQAAAAJ):** 18 peer-reviewed publications (6 first-author, 1,771 citations, h-index 17) on deep learning for molecular reactivity and drug metabolism.
+- **[US Patent 12217493B2](https://patents.google.com/patent/US12217493B2/en):** Co-inventor, *Methods, systems, and media for generating video classifications using multimodal video analysis*.
