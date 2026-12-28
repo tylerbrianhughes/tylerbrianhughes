@@ -15,5 +15,5 @@ Principal Data Scientist at OpenX | Computational Systems Ph.D. (Washington Univ
 
 ## Research & Patent
 
-- **[Google Scholar](https://scholar.google.com/citations?user=CTU5IeQAAAAJ):** 18 peer-reviewed publications (6 first-author, 1,782 citations, h-index 17) on deep learning for molecular reactivity and drug metabolism.
+- **[Google Scholar](https://scholar.google.com/citations?user=CTU5IeQAAAAJ):** 18 peer-reviewed publications (6 first-author, 1,785 citations, h-index 17) on deep learning for molecular reactivity and drug metabolism.
 - **[US Patent 12217493B2](https://patents.google.com/patent/US12217493B2/en):** Co-inventor, *Methods, systems, and media for generating video classifications using multimodal video analysis*.
